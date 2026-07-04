@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Suite">
+	<test name="MyTest">
+		<classes>
+			<class name="TestNG.D_13_4_LoginScenario">
+			<methods>
+                <exclude name="loginwithDatas"/>
+             </methods>   
+			</class>
+			<class name="TestNG.D_12_2_Using_Priority">
+			</class>
+			<class name="TestNG.D_14_1_AssertionInTestNG">
+			</class>
+		</classes>
+	</test>
+</suite>

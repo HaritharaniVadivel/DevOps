@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Suite">
+	<test name="MyTest">
+		<classes>
+			<class name="TestNG.D_12_1_FirstScript">
+			</class>
+		</classes>
+		<groups>
+            <run>
+                <include name="smoke" />
+                <exclude name="Regression" />
+            </run>
+            </groups>
+	</test>
+</suite>

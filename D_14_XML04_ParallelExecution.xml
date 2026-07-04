@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Suite">
+	<test name="MyTest" Thread-count="3" parallel="Methods">
+		<classes>
+			<class name="TestNG.D_14_2_ParallelExecution">	
+			</class>	
+		</classes>
+	</test>
+</suite>

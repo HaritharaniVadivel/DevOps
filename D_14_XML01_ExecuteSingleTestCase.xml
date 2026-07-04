@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Suite">
+	<test name="MyTest">
+		<classes>
+			<class name="TestNG.D_13_4_LoginScenario">
+				<methods>
+					<include name="loginwithDatas" />
+					<exclude name="loginwithInvalidDatas" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>
